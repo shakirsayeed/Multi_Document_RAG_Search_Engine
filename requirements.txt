@@ -1,0 +1,25 @@
+# streamlit
+# langchain
+# langchain-core
+# langchain-community
+# langchain_vectorstores
+# langchain-groq
+# faiss-cpu
+# sentence-transformers
+# tavily-python
+# pydantic-settings
+# python-dotenv
+
+streamlit>=1.31
+langchain>=0.1.16
+langchain-core>=0.1.45
+langchain-community>=0.0.36
+langchain-groq>=0.1.2
+
+faiss-cpu>=1.7.4
+sentence-transformers>=2.2.2
+tavily-python>=0.3.3
+
+pydantic>=2.6
+pydantic-settings>=2.2.1
+python-dotenv>=1.0.1
